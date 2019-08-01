@@ -1,2 +1,1 @@
-# Welcome to the ATATvI wiki!
-## Table of Contents: 
+Hello! We are MARV, a team of dedicated developers working to create impactful tools with natural language processing technology.
