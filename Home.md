@@ -1,5 +1,5 @@
 # Hello! 
-## We are MARV team of dedicated developers working to create impactful tools with natural language processing technology.
+## We are MARV, a team of dedicated developers working to create impactful tools with natural language processing technology.
 
 ### Background
 As team MARV we identify strongly with Marvin from The Hitchhiker's Guide to the Galaxy novel by Douglas Adams. Marvin is known in the Hitchhikers as Marvin the Paranoid Android (shout out to Radiohead) and sometimes as Marvin the Depressed Robot. For sure Marvin has a slight predisposition that tends towards negative self talk. However, we feel that much of Marvin’s outlook on life is caused by the language people use around him and the words they direct to him.
