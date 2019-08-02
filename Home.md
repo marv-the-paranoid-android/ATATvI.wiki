@@ -20,6 +20,7 @@ Provide a high level comparison of the discrepancies to the user.
 
 
 ### Stretch Goals
+* Train our own Natural Language Processor using the Karis API to meet specific needs, enumerated below: 
 * Be able to analyze social media (Tweets etc.) for potentially gender biased words.
 * Be able to analyze audio files for potentially gender biased words.
 * Be able to analyze movie files for potentially gender biased words.
